@@ -263,13 +263,15 @@ body[data-mode] #resumo{max-width:1140px;padding:30px 24px 50px;margin:auto}
 @media(max-width:680px){.answer-tools{margin:14px 0;gap:9px}.flag{font-size:14px}.finish-quiz{margin-left:0}.score-head h1{font-size:26px}#scoreboard{gap:8px}#scoreboard>div{padding:12px;gap:6px}#scoreboard span{font-size:14px}body[data-mode] #resumo{padding:16px}#resumo .filters{display:grid;grid-template-columns:1fr 1fr}.filters button{font-size:14px;padding:8px 4px}.review-group h3{font-size:16px;padding:12px}.review-row{grid-template-columns:auto minmax(0,1fr);padding:13px;align-items:baseline;gap:7px 12px}.topic-slide{grid-column:2}.review-task p{font-size:15px}.review-heading h2{font-size:22px}.review-heading{gap:6px}.score-help{font-size:14px}}
 @media print{.flag,.finish-quiz,.open-summary,body[data-mode] #resumo,.resume-exam,.filters{display:none!important}}
 
+
+@media(max-width:940px){.bar{gap:12px}nav{gap:12px}}@media(max-width:680px){nav a{font-size:clamp(11px,3.4vw,14px)}nav{gap:4px}.bar{gap:0;padding-inline:10px}}
 </style>
 </head>
 <body id="inicio">
 <header id="top">
 <div class="bar">
 <a href="#inicio" class="brand" aria-label="Início do curso"><img src="data:image/webp;base64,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" width="102" alt="Green"><span>LPIC-1 <small>101-500</small></span></a>
-<nav aria-label="Conteúdo"><a id="tab-lessons" href="#inicio">Aulas</a><a id="tab-guide" href="#f1">Guia de consulta</a><a id="tab-exam" href="#q1">Simulado</a></nav>
+<nav aria-label="Conteúdo"><a id="tab-lessons" href="#inicio">Aulas</a><a id="tab-guide" href="#f1">Guia de consulta</a><a id="tab-exam" href="#q1">Simulado</a><a href="https://triinkaz.github.io/green-lpi101/laboratorios/">Laboratórios</a></nav>
 <button id="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="m15 15 6 6"></path></svg> Buscar <kbd>Ctrl K</kbd></button>
 </div>
 </header>
@@ -280,6 +282,7 @@ body[data-mode] #resumo{max-width:1140px;padding:30px 24px 50px;margin:auto}
 <h1>Linux na prática</h1>
 <p>Acompanhe os pedidos da Horizonte, do primeiro arquivo à recuperação do backup. Use o terminal para descobrir onde cada etapa falhou e conferir a solução.</p>
 <a id="resume" class="start" href="#a1">Começar pela aula 1 →</a>
+<a href="https://triinkaz.github.io/green-lpi101/laboratorios/" style="display:inline-block;margin:12px 10px;font-size:15px;font-weight:700">Instalar os laboratórios →</a>
 </div>
 <a class="shell" href="#a2-s23" aria-label="Ver exemplo de um pedido duplicado na aula 2">
 <div><i></i><i></i><i></i><span>financeiro &nbsp; / &nbsp; exemplo</span></div>
